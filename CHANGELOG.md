@@ -5,6 +5,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026.12.1 LTS BUILD 1] - 2026-Dec-12
+- fix: Fixed lag spikes in PVP tick loop when running many worlds
+- fix: Fixed server crash when a world failed to unload properly
+  - *Unloading a world asynchronously is now rejected, plugins must unload worlds on the main thread*
+- fix: Fixed Rod modifier not being applied to knockback hit delay
+- fix: Fixed ImanitySpigot placeholders failing to register with PlaceholderAPI
+  - *Fixed [#283](https://github.com/Imanity-Software/ImanitySpigot3-git/issues/283)*
+- fix: Fixed NPE on null join, quit, kick leave and death messages, and on unset book title and author
+- fix: Fixed `spigot().getConfig()` returning bukkit.yml instead of spigot.yml
+  - *Fixes BungeeGuard wrongly detecting `settings.bungeecord` as disabled*
+- feat: Added ItemStack hover event support for Adventure
+- fix: Fixed mouseDelayFix dropping queued right-clicks when switching hotbar slots
+- fix: Fixed bow still firing when a player enters spectator mode while drawing it
+
 ## [2026.9.1 LTS BUILD 2] - 2026-Aug-29
 - fix: Fixed adventure patch
 
